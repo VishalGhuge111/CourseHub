@@ -1,0 +1,57 @@
+project-root/
+├── README.md
+├── backend/
+│   ├── package.json
+│   ├── .env.example
+│   └── src/
+│       ├── config/
+│       │   └── db.js
+│       ├── models/
+│       │   ├── User.js
+│       │   ├── Course.js
+│       │   └── Enrollment.js
+│       ├── controllers/
+│       │   ├── auth.controller.js
+│       │   ├── course.controller.js
+│       │   ├── enrollment.controller.js
+│       │   └── admin.controller.js
+│       ├── routes/
+│       │   ├── auth.routes.js
+│       │   ├── course.routes.js
+│       │   ├── enrollment.routes.js
+│       │   └── admin.routes.js
+│       ├── middleware/
+│       │   ├��─ auth.middleware.js
+│       │   ├── role.middleware.js
+│       │   └── error.middleware.js
+│       ├── seed.js
+│       ├── app.js
+│       └── server.js
+└── frontend/
+    ├── package.json
+    ├── .env.example
+    ├── vite.config.js
+    ├── tailwind.config.js
+    ├── postcss.config.js
+    ├── index.html
+    └── src/
+        ├── main.jsx
+        ├── App.jsx
+        ├── styles/
+        │   └── globals.css
+        ├── api/
+        │   └── axios.js
+        ├── context/
+        │   └── AuthContext.jsx
+        ├── components/
+        │   ├── Navbar.jsx
+        │   ├── CourseCard.jsx
+        │   └── ProtectedRoute.jsx
+        └── pages/
+            ├── Landing.jsx
+            ├── Login.jsx
+            ├── Signup.jsx
+            ├── Courses.jsx
+            ├── CourseDetail.jsx
+            ├── Dashboard.jsx
+            └── Admin.jsx
